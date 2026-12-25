@@ -123,6 +123,26 @@ As the database is MySQL in this project, we need to import the datasets from My
 
 <img width="1272" height="706" alt="Finance View+00-00-00 000-00-00-11 000" src="https://github.com/user-attachments/assets/3df39bc8-e982-4905-82b8-7aa6ba7d5901" />
 
+# Marketing View
+
+<img width="1272" height="706" alt="Marketing View+00-00-00 000-00-00-12 000" src="https://github.com/user-attachments/assets/080c5ff0-c523-46ce-8872-4b09846e54cd" />
+
+# Sales View
+
+<img width="1272" height="706" alt="Sales View+00-00-00 000-00-00-14 933" src="https://github.com/user-attachments/assets/a097e10f-619f-428d-ab86-4df28e6c30cc" />
+
+# Supply Chain View
+
+<img width="1272" height="706" alt="Supply Chain View+00-00-00 000-00-00-10 000" src="https://github.com/user-attachments/assets/aa5330f2-93ea-4bc9-87cc-4c5ed3d3f1d3" />
+
+# Executive View
+
+<img width="1272" height="706" alt="Executive View+00-00-00 000-00-00-13 205" src="https://github.com/user-attachments/assets/b63d822f-ab0e-4cbd-829f-0564136bcc98" />
+
+
+
+
+
 
 
 
