@@ -41,3 +41,10 @@ AtliQ Hardware is growing rapidly in the recent years, and they have decided to 
 - What can go wrong while building this project?
 - what are all the resources/ data needed to build this dashboard?
 - is there any inputs from stakeholders in terms of design and views of the dashboard?
+
+# Dataset Overview
+Understanding what data is available will be more helpful while doing analysis. before jumping on to the analysis get good understanding of what are data available.
+
+Dimension table : It will have the static data like details of customer and products
+
+Fact table : It will have the data about the transactions
