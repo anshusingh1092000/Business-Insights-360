@@ -116,6 +116,17 @@ As the database is MySQL in this project, we need to import the datasets from My
 # Home Page
 <img width="1333" height="738" alt="Home Page" src="https://github.com/user-attachments/assets/f6dd0ed4-7d22-48f9-8083-d1790cfe4052" />
 
+# Info Page
+<img width="1332" height="742" alt="Info Page" src="https://github.com/user-attachments/assets/97ca0ba4-d2f4-4320-ba40-0d0226a5e5d5" />
+
+# Finance View
+
+
+https://github.com/user-attachments/assets/4ba3fc18-246c-4b6e-bd45-f434be1fcc16
+
+
+
+
   
   
   
