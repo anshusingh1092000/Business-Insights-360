@@ -53,17 +53,17 @@ Fact table : It will have the data about the transactions
   - dim_customer
     - 27 distinct markets (ex India, USA, spain)
     - 75 distinct customers thorough out the market
- - 2 types of platforms
-   - Brick & Motors - Physical/offline store
-   - E-commerce - Online Store (Amazon, flipkart)
-  - Three channels
-   - Retailer
-   - Direct
-   - Distributors
+    - 2 types of platforms
+      - Brick & Motors - Physical/offline store
+      - E-commerce - Online Store (Amazon, flipkart)
+    - Three channels
+      - Retailer
+      - Direct
+      - Distributors
   - dim_market
-    - 27 distinct markets (ex India, USA, spain)
-    - 7 sub-zones
-    - 4 regions
+     - 27 distinct markets (ex India, USA, spain)
+     - 7 sub-zones
+     - 4 regions
       - APAC
       - EU
       - NA
