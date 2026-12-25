@@ -1,3 +1,5 @@
+
+
 # Business Insights 360
 
 # Project Overview
@@ -111,6 +113,9 @@ As the database is MySQL in this project, we need to import the datasets from My
 
 # Dashboard
 
-  # Overall Report
+# Home Page
+<img width="1333" height="738" alt="Home Page" src="https://github.com/user-attachments/assets/f6dd0ed4-7d22-48f9-8083-d1790cfe4052" />
+
+  
   
   
