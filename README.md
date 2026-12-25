@@ -101,3 +101,10 @@ Fact table : It will have the data about the transactions
      - Has the details of pre invoice deductions percentage for each cutomer with year
   - Post_invoice_deductions
      - Post invoice deductions and other deductions details
+
+# Importing data into PowerBi
+As the database is MySQL in this project, we need to import the datasets from Mysql database to PowerBi by providing the Database access credential.
+
+# Data Model
+
+<img width="1213" height="722" alt="Screenshot 2026-12-25 105358" src="https://github.com/user-attachments/assets/168d6941-5c6e-4d5b-87eb-7da47bc0bf91" />
