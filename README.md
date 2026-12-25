@@ -122,7 +122,7 @@ As the database is MySQL in this project, we need to import the datasets from My
 # Finance View
 
 
-https://github.com/user-attachments/assets/4ba3fc18-246c-4b6e-bd45-f434be1fcc16
+
 
 
 
