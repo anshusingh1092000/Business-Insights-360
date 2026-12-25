@@ -121,7 +121,7 @@ As the database is MySQL in this project, we need to import the datasets from My
 
 # Finance View
 
-<img width="480" height="270" alt="Finance View+00-00-00 000-00-00-11 000" src="https://github.com/user-attachments/assets/49c65257-13df-4d4f-9562-f5fba931d127" />
+
 
 
 
