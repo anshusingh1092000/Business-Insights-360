@@ -114,30 +114,36 @@ As the database is MySQL in this project, we need to import the datasets from My
 # Dashboard
 
 # Home Page
-<img width="1333" height="738" alt="Home Page" src="https://github.com/user-attachments/assets/f6dd0ed4-7d22-48f9-8083-d1790cfe4052" />
+<img width="1298" height="727" alt="Screenshot 2026-12-27 104600" src="https://github.com/user-attachments/assets/adc5bea9-5671-40cd-b8c4-2fdb30f2b9a3" />
+
 
 # Info Page
 <img width="1332" height="742" alt="Info Page" src="https://github.com/user-attachments/assets/97ca0ba4-d2f4-4320-ba40-0d0226a5e5d5" />
 
 # Finance View
 
-<img width="1272" height="706" alt="Finance View+00-00-00 000-00-00-11 000" src="https://github.com/user-attachments/assets/3df39bc8-e982-4905-82b8-7aa6ba7d5901" />
+<img width="1260" height="706" alt="Finance View+00-00-00 000-00-00-12 800" src="https://github.com/user-attachments/assets/5bc38eb9-ce11-4270-9cf5-d70adec4282a" />
+
 
 # Marketing View
 
-<img width="1272" height="706" alt="Marketing View+00-00-00 000-00-00-12 000" src="https://github.com/user-attachments/assets/080c5ff0-c523-46ce-8872-4b09846e54cd" />
+<img width="1260" height="706" alt="Marketing+00-00-00 000-00-00-10 433" src="https://github.com/user-attachments/assets/405e4e2f-6a59-4f84-89d8-7f9f05429c0d" />
+
 
 # Sales View
 
-<img width="1272" height="706" alt="Sales View+00-00-00 000-00-00-14 933" src="https://github.com/user-attachments/assets/a097e10f-619f-428d-ab86-4df28e6c30cc" />
+<img width="1260" height="706" alt="Sales View+00-00-00 000-00-00-13 533" src="https://github.com/user-attachments/assets/5075f872-0f6a-4967-93a9-06e7d6882714" />
+
 
 # Supply Chain View
 
-<img width="1272" height="706" alt="Supply Chain View+00-00-00 000-00-00-10 000" src="https://github.com/user-attachments/assets/aa5330f2-93ea-4bc9-87cc-4c5ed3d3f1d3" />
+<img width="1260" height="706" alt="Supply chain+00-00-00 000-00-00-14 570" src="https://github.com/user-attachments/assets/3504790c-e950-42f2-b5df-8afae17b4b3a" />
+
 
 # Executive View
 
-<img width="1272" height="706" alt="Executive View+00-00-00 000-00-00-13 205" src="https://github.com/user-attachments/assets/b63d822f-ab0e-4cbd-829f-0564136bcc98" />
+<img width="1260" height="706" alt="Executive+00-00-00 000-00-00-14 700" src="https://github.com/user-attachments/assets/5ec25c6d-3a0c-448e-85fe-b2d8555dd684" />
+
 
 
 
