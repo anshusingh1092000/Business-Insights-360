@@ -108,13 +108,14 @@ Fact table : It will have the data about the transactions
 As the database is MySQL in this project, we need to import the datasets from Mysql database to PowerBi by providing the Database access credential.
 
 # Data Model
+<img width="1362" height="711" alt="Screenshot 2026-12-27 110301" src="https://github.com/user-attachments/assets/d1e721aa-0f5b-49cf-a7e6-ad6dc093d85a" />
 
-<img width="1213" height="722" alt="Screenshot 2026-12-25 105358" src="https://github.com/user-attachments/assets/168d6941-5c6e-4d5b-87eb-7da47bc0bf91" />
 
 # Dashboard
 
 # Home Page
-<img width="1298" height="727" alt="Screenshot 2026-12-27 104600" src="https://github.com/user-attachments/assets/adc5bea9-5671-40cd-b8c4-2fdb30f2b9a3" />
+<img width="1332" height="745" alt="Screenshot 2026-12-27 110849" src="https://github.com/user-attachments/assets/d7e5e139-401d-4790-a879-690bbd27b373" />
+
 
 
 # Info Page
