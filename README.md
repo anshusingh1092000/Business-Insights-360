@@ -147,7 +147,7 @@ As the database is MySQL in this project, we need to import the datasets from My
 
 
 
-https://github.com/user-attachments/assets/0ac4e0a7-9f1b-487e-a7bc-633578834250
+
 
 
 
