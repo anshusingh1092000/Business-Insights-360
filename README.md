@@ -145,6 +145,11 @@ As the database is MySQL in this project, we need to import the datasets from My
 
 <img width="1260" height="706" alt="Executive+00-00-00 000-00-00-14 700" src="https://github.com/user-attachments/assets/5ec25c6d-3a0c-448e-85fe-b2d8555dd684" />
 
+# Support
+
+<img width="1331" height="745" alt="Support" src="https://github.com/user-attachments/assets/1335b2cb-8e15-4554-bc0d-016a8a1c5287" />
+
+
 
 
 
